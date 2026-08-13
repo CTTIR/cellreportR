@@ -53,18 +53,32 @@ for guided analysis by laboratory personnel.
 
 Useful links:
 
-- <https://github.com/cttir/cellreportR>
+- <https://github.com/CTTIR/cellreportR>
 
 - <https://cttir.github.io/cellreportR/>
 
-- Report bugs at <https://github.com/cttir/cellreportR/issues>
+- Report bugs at <https://github.com/CTTIR/cellreportR/issues>
 
 ## Author
 
-**Maintainer**: R. Heller <raban.heller@charite.de>
-()
+**Maintainer**: Raban Heller <raban.heller@charite.de>
+() \[copyright holder\]
 
 Authors:
 
-- R. Heller <raban.heller@charite.de>
- 
+- Raban Heller <raban.heller@charite.de>
+  \[copyright holder\]
+
+- Leila Schwindling
+
+- Alexander Büchner
+
+- Lucia Lindenberger
+
+- Steffen Müller
+
+- Michael Hannemann
+
+- Gerhard Achatz
+
+- Simone Rothmiller
