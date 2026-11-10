@@ -61,12 +61,12 @@ Useful links:
 
 ## Author
 
-**Maintainer**: Raban Heller <raban.heller@charite.de>
+**Maintainer**: Raban Heller <raban.heller@uni-ulm.de>
 () \[copyright holder\]
 
 Authors:
 
-- Raban Heller <raban.heller@charite.de>
+- Raban Heller <raban.heller@uni-ulm.de>
   \[copyright holder\]
 
 - Leila Schwindling
