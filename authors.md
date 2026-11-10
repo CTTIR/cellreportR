@@ -2,7 +2,7 @@
 
 ## Authors
 
-- **Raban Heller**. Author, maintainer, copyright holder.
+- **R. Heller**. Author, maintainer, copyright holder.
   
 
 - **Leila Schwindling**. Author.
