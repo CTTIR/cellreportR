@@ -46,11 +46,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Raban Heller \email{raban.heller@charite.de} [copyright holder]
+\strong{Maintainer}: Raban Heller \email{raban.heller@uni-ulm.de} [copyright holder]
 
 Authors:
 \itemize{
-  \item Raban Heller \email{raban.heller@charite.de} [copyright holder]
+  \item Raban Heller \email{raban.heller@uni-ulm.de} [copyright holder]
   \item Leila Schwindling
   \item Alexander Büchner
   \item Lucia Lindenberger
