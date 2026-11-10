@@ -61,12 +61,12 @@ Useful links:
 
 ## Author
 
-**Maintainer**: Raban Heller <raban.heller@uni-ulm.de>
+**Maintainer**: R. Heller <raban.heller@uni-ulm.de>
 () \[copyright holder\]
 
 Authors:
 
-- Raban Heller <raban.heller@uni-ulm.de>
+- R. Heller <raban.heller@uni-ulm.de>
   \[copyright holder\]
 
 - Leila Schwindling
