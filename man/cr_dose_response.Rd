@@ -39,9 +39,30 @@ across doses. Supports 4-parameter log-logistic (\code{"4pl"}),
 }
 \details{
 The 4PL model fitted is:
-\deqn{y = d + \frac{a - d}{1 + (x / e)^b}}
-where \code{a} is the top asymptote, \code{d} the bottom asymptote, \code{e} the
-inflection point (EC50 / IC50), and \code{b} the Hill slope.
+\deqn{y = d + \frac{a - d}{1 + \exp(b\,(x - e))}}
+where \code{x} is the dose on the fitting scale (\code{log10(dose)} when
+\code{log_dose = TRUE}, the untransformed dose otherwise), \code{a} and \code{d} are
+the asymptotes approached at low and at high \code{x} when \code{b} is positive
+(and the reverse when \code{b} is negative), \code{e} is the inflection point
+on the fitting scale, and \code{b} is the slope on that scale. The 3PL
+model is the same curve with \code{d} fixed at zero.
+
+With \code{log_dose = TRUE} this is the four-parameter log-logistic curve
+\eqn{y = d + (a - d) / (1 + (\mathrm{dose} / \mathrm{EC50})^h)} with
+\eqn{\mathrm{EC50} = 10^e} and Hill slope \eqn{h = b / \ln 10}.
+\code{params} reports \code{e} and \code{b} on the fitting scale; \code{\link[=cr_ic50]{cr_ic50()}}
+back-transforms \code{e} to the dose scale. With \code{log_dose = FALSE} the
+curve is logistic in the dose itself and \code{b} is not a Hill slope.
+The \code{log_dose = TRUE} curve is the log-logistic parameterisation that
+carries the logarithm of the half-maximal dose as a parameter (Ritz
+et al. 2015, Eq. 3, p. 3), written with base-10 instead of natural
+logarithms; \code{a} and \code{d} take the place of the two limits called \code{d}
+and \code{c} there.
+
+When the nonlinear fit cannot be obtained (for example with fewer
+distinct doses than parameters) a straight line is fitted instead and
+the \code{model} element of the result reads \code{"linear"}; check it before
+interpreting \code{params}, and note that \code{\link[=cr_ic50]{cr_ic50()}} then returns \code{NA}.
 }
 \examples{
 exp <- cr_example_experiment(seed = 1, n_cells_per_well = 30)
@@ -50,4 +71,9 @@ exp$design$dose <- ifelse(exp$design$treatment == "CompoundA_high",
                           500, exp$design$dose)
 fit <- cr_dose_response(exp, channel = "marker_1", model = "4pl")
 print(fit$params)
+}
+\references{
+Ritz C, Baty F, Streibig JC, Gerhard D (2015). Dose-response analysis
+using R. \emph{PLoS ONE} 10(12), e0146021, section "Built-in dose-response
+models", Eqs. 2 and 3, p. 3. \doi{10.1371/journal.pone.0146021}
 }

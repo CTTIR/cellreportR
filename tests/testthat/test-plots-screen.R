@@ -283,3 +283,51 @@ test_that("cr_save_plot writes one non-empty file per format", {
   expect_error(cr_save_plot(p, file.path(dir, "x"), formats = character()),
                "at least one file format")
 })
+
+test_that("cr_plot_sample_size places each value label on its own bar", {
+  sizes <- data.frame(
+    group = c("CompoundA", "CompoundB", "CompoundC"),
+    n_observed = c(12, 84, 640),
+    n_conservative = c(46, NA, NA)
+  )
+  on_bars <- function(p, n_positions) {
+    built <- ggplot2::ggplot_build(p)
+    bars <- built$data[[1L]]
+    text <- built$data[[2L]]
+    bars <- bars[order(bars$y, bars$x), c("x", "y")]
+    text <- text[order(text$y, text$x), c("x", "y")]
+    # Dodged bars and their labels share an x position, including the
+    # group that carries both an observed and a conservative bar.
+    expect_equal(as.numeric(text$x), as.numeric(bars$x))
+    expect_equal(text$y, bars$y)
+    expect_equal(length(unique(round(bars$x, 6))), n_positions)
+  }
+  on_bars(cr_plot_sample_size(sizes), 4L)
+  on_bars(cr_plot_sample_size(sizes, log_y = FALSE), 4L)
+
+  # Several coloured groups share one axis label, as in a contrast-by-
+  # compound screen; the colour column is given in a non-alphabetical order.
+  grid <- expand.grid(
+    contrast = c("Dose_10", "Dose_50"),
+    compound = c("CompoundD", "CompoundA", "CompoundC"),
+    stringsAsFactors = FALSE
+  )
+  grid$n_observed <- c(9, 3, 11, 4, 17, 8)
+  grid$n_conservative <- c(93, NA, 120, 10, NA, 66)
+  p <- cr_plot_sample_size(grid, label = "contrast", colour_by = "compound")
+  on_bars(p, 10L)
+  # The plot data keep their columns; grouping is not stored in them.
+  expect_named(p$data, c("contrast", "compound", "kind", "n"))
+  grid$compound <- factor(grid$compound,
+                          levels = c("CompoundC", "CompoundD", "CompoundA"))
+  on_bars(cr_plot_sample_size(grid, label = "contrast",
+                              colour_by = "compound"), 10L)
+  # A missing colour value is a group of its own for bars and labels alike,
+  # whether the column is a factor or a character vector.
+  grid$compound[grid$compound == "CompoundD"] <- NA
+  on_bars(cr_plot_sample_size(grid, label = "contrast",
+                              colour_by = "compound"), 10L)
+  grid$compound <- as.character(grid$compound)
+  on_bars(cr_plot_sample_size(grid, label = "contrast",
+                              colour_by = "compound"), 10L)
+})

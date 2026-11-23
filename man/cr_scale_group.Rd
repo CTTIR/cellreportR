@@ -14,7 +14,7 @@ cr_scale_group(
 }
 \arguments{
 \item{aesthetics}{Character vector of aesthetics to scale. Any of
-\code{"colour"}, \code{"color"}, \code{"fill"}, \code{"shape"}.}
+\code{"colour"}, \code{"color"}, \code{"fill"}, \code{"shape"}, \code{"linetype"}.}
 
 \item{name}{Legend title. \code{NULL} (default) keeps the mapped variable name.}
 
@@ -26,7 +26,7 @@ which is the one drawn on top.}
 \item{drop}{Passed to the underlying scales: drop unused factor levels
 (default \code{TRUE}).}
 
-\item{mode}{Colour or grayscale palette for colour/fill aesthetics.}
+\item{mode}{\code{"colour"} or \code{"grayscale"} palette for colour/fill aesthetics.}
 }
 \value{
 A list of \code{ggplot2} scales.
