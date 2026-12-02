@@ -3,7 +3,6 @@
 ## Authors
 
 - **R. Heller**. Author, maintainer, copyright holder.
-  
 
 - **Leila Schwindling**. Author.
 
