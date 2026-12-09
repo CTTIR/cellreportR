@@ -7,20 +7,6 @@ doi: 10.5281/zenodo.21889928
 authors:
 - family-names: Heller
   given-names: R.
-- family-names: Schwindling
-  given-names: Leila
-- family-names: Büchner
-  given-names: Alexander
-- family-names: Lindenberger
-  given-names: Lucia
-- family-names: Müller
-  given-names: Steffen
-- family-names: Hannemann
-  given-names: Michael
-- family-names: Achatz
-  given-names: Gerhard
-- family-names: Rothmiller
-  given-names: Simone
 repository-code: https://github.com/CTTIR/cellreportR
 license: MIT
 identifiers:

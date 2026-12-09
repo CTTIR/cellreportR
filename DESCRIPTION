@@ -1,17 +1,8 @@
 Package: cellreportR
 Title: Cell Culture Microscopy Assay Analysis and Reporting
 Version: 0.3.0
-Authors@R: c(
-    person("R.", "Heller",
-           email = "raban.heller@uni-ulm.de",
-           role = c("aut", "cre", "cph")),
-    person("Leila", "Schwindling", role = "aut"),
-    person("Alexander", "Büchner", role = "aut"),
-    person("Lucia", "Lindenberger", role = "aut"),
-    person("Steffen", "Müller", role = "aut"),
-    person("Michael", "Hannemann", role = "aut"),
-    person("Gerhard", "Achatz", role = "aut"),
-    person("Simone", "Rothmiller", role = "aut"))
+Authors@R: 
+    person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"))
 Description: Provides an analysis and reporting pipeline for cell culture
     assays read out by microscopy, starting from segmented single-cell
     exports such as those written by 'segmantR', 'CellProfiler' or 'QuPath'.
