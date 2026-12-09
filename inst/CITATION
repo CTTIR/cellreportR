@@ -12,7 +12,18 @@ bibentry(
   bibtype = "Manual",
   title   = "cellreportR: Cell Culture Microscopy Assay Analysis and Reporting",
   author  = c(
-    person("R.", "Heller")
+    person("R.", "Heller"),
+    person("Leila", "Schwindling"),
+    person("Alexander", "Büchner"),
+    person("Lucia", "Lindenberger"),
+    person("Steffen", "Müller"),
+    person("Michael", "Hannemann"),
+    person("Gerhard", "Achatz"),
+    person("Konrad", "Steinestel"),
+    person("Adrian", "Neu"),
+    person("Dirk", "Steinritz"),
+    person("Kai", "Kehe"),
+    person("Simone", "Rothmiller")
   ),
   year    = "2026",
   note    = sprintf("R package version %s", vers),

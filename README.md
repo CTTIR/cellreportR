@@ -337,7 +337,9 @@ Cite the exact version used. This checkout is the unpublished corrective
 version 0.3.0; no verified DOI is currently attached to it. For this
 version, the citation is:
 
-> Heller R (2026). _cellreportR: Cell Culture Microscopy
+> Heller R, Schwindling L, Büchner A, Lindenberger L, Müller S,
+> Hannemann M, Achatz G, Steinestel K, Neu A, Steinritz D, Kehe K,
+> Rothmiller S (2026). _cellreportR: Cell Culture Microscopy
 > Assay Analysis and Reporting_. R package version 0.3.0,
 > <https://github.com/CTTIR/cellreportR>.
 
@@ -346,7 +348,11 @@ BibTeX:
 ```bibtex
 @Manual{cellreportR,
   title  = {cellreportR: Cell Culture Microscopy Assay Analysis and Reporting},
-  author = {R. Heller},
+  author = {R. Heller and Leila Schwindling and Alexander B\"uchner and
+            Lucia Lindenberger and Steffen M\"uller and Michael
+            Hannemann and Gerhard Achatz and Konrad Steinestel and
+            Adrian Neu and Dirk Steinritz and Kai Kehe and Simone
+            Rothmiller},
   year   = {2026},
   note   = {R package version 0.3.0},
   url    = {https://github.com/CTTIR/cellreportR},
