@@ -61,22 +61,10 @@ Useful links:
 
 ## Author
 
-**Maintainer**: R. Heller <raban.heller@uni-ulm.de> \[copyright holder\]
+**Maintainer**: R. Heller <raban.heller@uni-ulm.de> (affiliation: Ulm
+University) \[copyright holder\]
 
 Authors:
 
-- R. Heller <raban.heller@uni-ulm.de> \[copyright holder\]
-
-- Leila Schwindling
-
-- Alexander Büchner
-
-- Lucia Lindenberger
-
-- Steffen Müller
-
-- Michael Hannemann
-
-- Gerhard Achatz
-
-- Simone Rothmiller
+- R. Heller <raban.heller@uni-ulm.de> (affiliation: Ulm University)
+  \[copyright holder\]
