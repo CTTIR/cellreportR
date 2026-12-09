@@ -4,33 +4,18 @@
 
 - **R. Heller**. Author, maintainer, copyright holder.
 
-- **Leila Schwindling**. Author.
-
-- **Alexander Büchner**. Author.
-
-- **Lucia Lindenberger**. Author.
-
-- **Steffen Müller**. Author.
-
-- **Michael Hannemann**. Author.
-
-- **Gerhard Achatz**. Author.
-
-- **Simone Rothmiller**. Author.
-
 ## Citation
 
 Source:
 [`inst/CITATION`](https://github.com/CTTIR/cellreportR/blob/main/inst/CITATION)
 
-Heller R, Schwindling L, Büchner A, Lindenberger L, Müller S, Hannemann
-M, Achatz G, Rothmiller S (2026). *cellreportR: Cell Culture Microscopy
-Assay Analysis and Reporting*. R package version 0.3.0,
+Heller R (2026). *cellreportR: Cell Culture Microscopy Assay Analysis
+and Reporting*. R package version 0.3.0,
 <https://github.com/CTTIR/cellreportR>.
 
     @Manual{,
       title = {cellreportR: Cell Culture Microscopy Assay Analysis and Reporting},
-      author = {R. Heller and Leila Schwindling and Alexander Büchner and Lucia Lindenberger and Steffen Müller and Michael Hannemann and Gerhard Achatz and Simone Rothmiller},
+      author = {R. Heller},
       year = {2026},
       note = {R package version 0.3.0},
       url = {https://github.com/CTTIR/cellreportR},
