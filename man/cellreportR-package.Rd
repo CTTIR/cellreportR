@@ -46,18 +46,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: R. Heller \email{raban.heller@uni-ulm.de} [copyright holder]
+\strong{Maintainer}: R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
 
 Authors:
 \itemize{
-  \item R. Heller \email{raban.heller@uni-ulm.de} [copyright holder]
-  \item Leila Schwindling
-  \item Alexander Büchner
-  \item Lucia Lindenberger
-  \item Steffen Müller
-  \item Michael Hannemann
-  \item Gerhard Achatz
-  \item Simone Rothmiller
+  \item R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
 }
 
 }
