@@ -2,7 +2,8 @@ Package: cellreportR
 Title: Cell Culture Microscopy Assay Analysis and Reporting
 Version: 0.3.0
 Authors@R: c(
-    person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph")),
+    person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"),
+      comment = c(affiliation = "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin")),
     person("Leila", "Schwindling", role = "aut"),
     person("Alexander", "Büchner", role = "aut"),
     person("Lucia", "Lindenberger", role = "aut"),
