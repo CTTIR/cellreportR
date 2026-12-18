@@ -113,7 +113,7 @@
 <!-- cttir-vignette-logo: end -->
 <p>The laboratory-reporting layer separates analytical data and QC
 calculations from report metadata, classification, interpretation,
-rendering, and technical provenance. Rendering consumes finalised
+rendering, and technical provenance. Rendering uses the finalised
 objects and does not recalculate or reinterpret analytical values.</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">exp</span> <span class="op">&lt;-</span> <span class="fu">cellreportR</span><span class="fu">::</span><span class="fu"><a href="../reference/cr_example_experiment.html">cr_example_experiment</a></span><span class="op">(</span>seed<span class="op">=</span><span class="fl">42</span>,n_cells_per_well<span class="op">=</span><span class="fl">3</span><span class="op">)</span></span>
@@ -186,11 +186,11 @@ Laboratory Report       Audit JSON
 human-facing            machine-facing
 concise                 exhaustive
 reviewable              reproducible</code></pre>
-<p>The XeLaTeX toolchain can embed the report fonts and supplies a
-foundation for future archival profiles. The package does not currently
-generate or claim PDF/A output: an archival mode would require a
-controlled colour profile, metadata setup, and validation with an
-independent PDF/A validator before it could be labelled as such.</p>
+<p>Embedding the report fonts with XeLaTeX provides a basis for future
+archival profiles. The package does not currently generate or claim
+PDF/A output: an archival mode would require a controlled colour
+profile, metadata setup, and validation with an independent PDF/A
+validator before it could be labelled as such.</p>
 <p><code><a href="../reference/cr_report_display_data.html">cr_report_display_data()</a></code> exposes the exact human labels
 and formatted values used for rendering while keeping stored ISO
 datetimes unchanged. A reusable profile can supply laboratory branding

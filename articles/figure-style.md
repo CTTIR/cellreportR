@@ -3,11 +3,12 @@
 ![cellreportR logo](figures/logo.svg)![cellreportR
 logo](figures/logo-dark.svg)
 
-cellreportR uses position first, then shape or line type, then colour.
-Colour is intentionally redundant for categorical distinctions. The
-restrained default palette is designed with common colour-vision
-deficiencies in mind, without a claim of formal accessibility
-certification.
+In cellreportR, differences are represented primarily by position,
+followed by shape or line type and finally by colour. For categorical
+distinctions, colour deliberately repeats information conveyed by the
+other visual cues. The restrained default palette is designed with
+common colour-vision deficiencies in mind, without a claim of formal
+accessibility certification.
 
 ``` r
 
@@ -96,8 +97,8 @@ cellreportR::cr_plot_qc_summary(qc)
 
 ![](figure-style_files/figure-html/qc-1.png)
 
-Exports have explicit dimensions and a white background, independent of
-an interactive plotting pane.
+The dimensions and white background of the exported figures are
+specified independently of the interactive plotting pane.
 
 ``` r
 

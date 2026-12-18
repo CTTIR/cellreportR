@@ -4,8 +4,8 @@
 logo](figures/logo-dark.svg)
 
 [`cr_dose_response()`](https://cttir.github.io/cellreportR/reference/cr_dose_response.md)
-fits three standard models to unit-level summaries of one channel across
-exposure levels:
+fits three standard models across exposure levels using unit-level
+summaries for a single channel:
 
 - **4PL** — four-parameter logistic in `log10(dose)`, with a free lower
   asymptote;
@@ -146,8 +146,8 @@ lin$params
 #> 2 slope        1488.
 ```
 
-Here the slope is the change in the unit-level median of `marker_1` per
-tenfold increase in exposure.
+In this analysis, the slope denotes the change in the unit-level median
+of `marker_1` per tenfold increase in exposure.
 
 ## Where this fits
 

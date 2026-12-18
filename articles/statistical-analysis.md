@@ -5,14 +5,14 @@ logo](figures/logo-dark.svg)
 
 ## Why the level of aggregation matters
 
-In a microscopy-based cell assay each treatment condition is measured
-across several wells, and each well holds many cells. Cells within a
-well are not independent: they share staining, focus and exposure.
-Treating every cell as an independent replicate inflates the sample size
-and, with it, the confidence of the answer.
+In a microscopy-based cell assay, each treatment condition is assessed
+in several wells, each containing numerous cells. Cells within the same
+well share staining, focus and exposure and are therefore not
+independent. Treating individual cells as independent replicates
+inflates the sample size and overstates the precision of the estimate.
 
-cellreportR supports both resolutions and asks you to say which one you
-mean:
+Both resolutions are supported in cellreportR. The intended resolution
+must be specified explicitly:
 
 - **Cell-level** tests treat each cell as a data point. Use them for
   distributional questions — is there a subpopulation shift, does a
@@ -196,18 +196,18 @@ cr_power_analysis(effect_size     = 0.3,
 #> 1         0.3            4              20  0.05 0.355
 ```
 
-Read the number for what the simulation models. The only source of
-spread between replicate means here is the averaging itself, so power
-rises steeply with `n_cells_per_rep`. Real units also differ from one
-another for reasons that more cells cannot average away — staining,
-focus, seeding density — and that component is not in this model. This
-is an idealised independent-cell scenario, not a formal upper bound or a
-validated prediction of laboratory power. A design decision needs an
-explicit between-unit variance model or an effect and variance estimated
-at the independent experimental-unit level.
+Read the number for what the simulation models. In this example,
+variation between replicate means arises solely from averaging.
+Consequently, power increases steeply with `n_cells_per_rep`. Real units
+also differ from one another for reasons that more cells cannot average
+away — staining, focus, seeding density — and that component is not in
+this model. This is an idealised independent-cell scenario, not a formal
+upper bound or a validated prediction of laboratory power. A design
+decision needs an explicit between-unit variance model or an effect and
+variance estimated at the independent experimental-unit level.
 
-For sizing a follow-up study from effects you have actually observed
-rather than from an assumed one, use
+To determine the sample size for a follow-up study on the basis of
+observed rather than assumed effects, use
 [`cr_power_grid()`](https://cttir.github.io/cellreportR/reference/cr_power_grid.md),
 which solves from the confidence bound nearer the null and so inherits
 the between-unit variability of the data it was given — see

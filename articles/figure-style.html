@@ -111,11 +111,12 @@
 <p><img class="cttir-vignette-logo-light" src="figures/logo.svg" alt="cellreportR logo" width="120" height="139"><img class="cttir-vignette-logo-dark" src="figures/logo-dark.svg" alt="cellreportR logo" width="120" height="139"></p>
 </div>
 <!-- cttir-vignette-logo: end -->
-<p>cellreportR uses position first, then shape or line type, then
-colour. Colour is intentionally redundant for categorical distinctions.
-The restrained default palette is designed with common colour-vision
-deficiencies in mind, without a claim of formal accessibility
-certification.</p>
+<p>In cellreportR, differences are represented primarily by position,
+followed by shape or line type and finally by colour. For categorical
+distinctions, colour deliberately repeats information conveyed by the
+other visual cues. The restrained default palette is designed with
+common colour-vision deficiencies in mind, without a claim of formal
+accessibility certification.</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">cellreportR</span><span class="fu">::</span><span class="fu"><a href="../reference/cr_palette.html">cr_palette</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##           blue     vermillion   bluish_green         orange reddish_purple </span></span>
@@ -171,8 +172,8 @@ certification.</p>
 <code class="sourceCode R"><span><span class="va">qc</span> <span class="op">&lt;-</span> <span class="fu">cellreportR</span><span class="fu">::</span><span class="fu"><a href="../reference/cr_report_qc.html">cr_report_qc</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Criterion A"</span>,<span class="st">"Criterion B"</span><span class="op">)</span>,<span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"met"</span>,<span class="st">"review"</span><span class="op">)</span>,<span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Configured criteria"</span>,<span class="st">"Configured criteria"</span><span class="op">)</span>,<span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"PASS"</span>,<span class="st">"WARN"</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="fu">cellreportR</span><span class="fu">::</span><span class="fu"><a href="../reference/cr_plot_qc_summary.html">cr_plot_qc_summary</a></span><span class="op">(</span><span class="va">qc</span><span class="op">)</span></span></code></pre></div>
 <p><img src="figure-style_files/figure-html/qc-1.png" class="r-plt" alt="" width="576"></p>
-<p>Exports have explicit dimensions and a white background, independent
-of an interactive plotting pane.</p>
+<p>The dimensions and white background of the exported figures are
+specified independently of the interactive plotting pane.</p>
 <div class="sourceCode" id="cb13"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">cellreportR</span><span class="fu">::</span><span class="fu"><a href="../reference/cr_save_figure.html">cr_save_figure</a></span><span class="op">(</span><span class="va">p</span>,<span class="st">"figure.pdf"</span>,size<span class="op">=</span><span class="st">"single"</span><span class="op">)</span></span>
 <span><span class="fu">cellreportR</span><span class="fu">::</span><span class="fu"><a href="../reference/cr_save_figure.html">cr_save_figure</a></span><span class="op">(</span><span class="va">p</span>,<span class="st">"figure-wide.pdf"</span>,size<span class="op">=</span><span class="st">"double"</span><span class="op">)</span></span>

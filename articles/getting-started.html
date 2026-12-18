@@ -111,19 +111,19 @@
 <p><img class="cttir-vignette-logo-light" src="figures/logo.svg" alt="cellreportR logo" width="120" height="139"><img class="cttir-vignette-logo-dark" src="figures/logo-dark.svg" alt="cellreportR logo" width="120" height="139"></p>
 </div>
 <!-- cttir-vignette-logo: end -->
-<p>cellreportR takes segmented single-cell microscopy data to a
-structured, auditable set of estimates. This vignette walks the short
-path on one plate using bundled synthetic data;
-<code><a href="../articles/end-to-end.html">vignette("end-to-end")</a></code> walks the long one, from files on
-disk to a finished report.</p>
+<p>In cellreportR, a structured, auditable set of estimates is obtained
+from segmented single-cell microscopy data. The abbreviated analysis is
+illustrated for a single plate using the supplied synthetic data. The
+accompanying vignette <code><a href="../articles/end-to-end.html">vignette("end-to-end")</a></code> describes the
+complete analysis from the original files to the final report.</p>
 <div class="section level2">
 <h2 id="load-example-data">1. Load example data<a class="anchor" aria-label="anchor" href="#load-example-data"></a>
 </h2>
 <p><code><a href="../reference/cr_example_experiment.html">cr_example_experiment()</a></code> simulates a 96-unit plate: six
 treatment levels, four channels, two plates and two pre-treatment
 intervals. Sub-threshold debris, a plate-edge effect and a pair of
-saturated units are built in, so the quality-control functions have
-something real to remove.</p>
+saturated units are included to illustrate their removal during quality
+control.</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">exp</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/cr_example_experiment.html">cr_example_experiment</a></span><span class="op">(</span>seed <span class="op">=</span> <span class="fl">42</span>, n_cells_per_well <span class="op">=</span> <span class="fl">60</span><span class="op">)</span></span>
 <span><span class="va">exp</span></span>
@@ -161,8 +161,8 @@ something real to remove.</p>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">4</span> CompoundC          970</span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">5</span> PosControl         924</span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">6</span> Untreated          971</span></span></code></pre></div>
-<p>A batch here is the combination of two columns, which is what later
-standardisation references:</p>
+<p>The combination of two columns defines the batch used for subsequent
+standardisation:</p>
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">exp</span><span class="op">$</span><span class="va">batch_vars</span></span>
 <span><span class="co">#&gt; [1] "plate"    "interval"</span></span>

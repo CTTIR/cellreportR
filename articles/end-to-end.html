@@ -111,17 +111,16 @@
 <p><img class="cttir-vignette-logo-light" src="figures/logo.svg" alt="cellreportR logo" width="120" height="139"><img class="cttir-vignette-logo-dark" src="figures/logo-dark.svg" alt="cellreportR logo" width="120" height="139"></p>
 </div>
 <!-- cttir-vignette-logo: end -->
-<p><code><a href="../articles/getting-started.html">vignette("getting-started")</a></code> runs the short path on a
-single plate. This vignette runs the long one, in the order the package
-is meant to be used:</p>
+<p><code><a href="../articles/getting-started.html">vignette("getting-started")</a></code> illustrates the abbreviated
+analysis for a single plate. The complete workflow is presented in the
+intended order of analysis:</p>
 <pre><code>files on disk -&gt; units -&gt; quality control -&gt; standardisation
     -&gt; effect sizes at two levels -&gt; sample size -&gt; report</code></pre>
-<p>Every stage is a separate exported function. Nothing here is a
-wrapper that hides a decision, because each of these stages <em>is</em>
-a decision, and the package’s job is to make it visible and auditable
-afterwards.</p>
-<p>All data below is synthetic and generated in-session under an
-explicit seed.</p>
+<p>Every stage is a separate exported function. Each stage <em>is</em> a
+decision. Keeping the functions separate makes these decisions explicit
+and allows them to be audited subsequently.</p>
+<p>All data in this example are synthetic and are generated within the
+session using an explicitly specified seed.</p>
 <div class="section level2">
 <h2 id="ingest-the-design-lives-in-the-tree-and-the-file-name">1. Ingest: the design lives in the tree and the file name<a class="anchor" aria-label="anchor" href="#ingest-the-design-lives-in-the-tree-and-the-file-name"></a>
 </h2>
@@ -166,8 +165,8 @@ acquisitions are never samples.</li>
 <div class="section level3">
 <h3 id="column-names-path-levels-file-name-grammar">Column names, path levels, file-name grammar<a class="anchor" aria-label="anchor" href="#column-names-path-levels-file-name-grammar"></a>
 </h3>
-<p>Three small declarations describe the tree. Each is an object you can
-print and check before a single file is read.</p>
+<p>Three small declarations describe the tree. Each object can be
+printed and checked before any file is read.</p>
 <div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">map</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/cr_column_map.html">cr_column_map</a></span><span class="op">(</span></span>
 <span>  exact <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Event Label"</span>          <span class="op">=</span> <span class="st">"cell_id"</span>,</span>
@@ -377,9 +376,8 @@ control of a unit’s own batch removes.</p>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">2</span> CompoundA | Exp_1 | Plate_2 | 15min      89     30        329. TRUE       </span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">3</span> CompoundA | Exp_1 | Plate_1 | 60min     179     45        433. TRUE       </span></span>
 <span><span class="co">#&gt; <span style="color: #BCBCBC;">4</span> CompoundA | Exp_1 | Plate_2 | 60min     101     21        588. TRUE</span></span></code></pre></div>
-<p>Inspect this table before standardising, not after: a batch with very
-few control cells, or none at all, is visible here while it is still
-cheap to notice.</p>
+<p>Inspect this table before standardisation to identify batches with
+very few or no control cells at an early stage.</p>
 <div class="sourceCode" id="cb14"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">ds</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/cr_standardize_batch.html">cr_standardize_batch</a></span><span class="op">(</span><span class="va">ds</span>,</span>
 <span>                           channel       <span class="op">=</span> <span class="st">"target_signal"</span>,</span>

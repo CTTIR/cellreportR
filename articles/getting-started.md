@@ -3,19 +3,21 @@
 ![cellreportR logo](figures/logo.svg)![cellreportR
 logo](figures/logo-dark.svg)
 
-cellreportR takes segmented single-cell microscopy data to a structured,
-auditable set of estimates. This vignette walks the short path on one
-plate using bundled synthetic data;
+In cellreportR, a structured, auditable set of estimates is obtained
+from segmented single-cell microscopy data. The abbreviated analysis is
+illustrated for a single plate using the supplied synthetic data. The
+accompanying vignette
 [`vignette("end-to-end")`](https://cttir.github.io/cellreportR/articles/end-to-end.md)
-walks the long one, from files on disk to a finished report.
+describes the complete analysis from the original files to the final
+report.
 
 ## 1. Load example data
 
 [`cr_example_experiment()`](https://cttir.github.io/cellreportR/reference/cr_example_experiment.md)
 simulates a 96-unit plate: six treatment levels, four channels, two
 plates and two pre-treatment intervals. Sub-threshold debris, a
-plate-edge effect and a pair of saturated units are built in, so the
-quality-control functions have something real to remove.
+plate-edge effect and a pair of saturated units are included to
+illustrate their removal during quality control.
 
 ``` r
 
@@ -63,8 +65,8 @@ cr_n_cells(exp, by = "treatment")
 #> 6 Untreated          971
 ```
 
-A batch here is the combination of two columns, which is what later
-standardisation references:
+The combination of two columns defines the batch used for subsequent
+standardisation:
 
 ``` r
 

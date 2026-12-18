@@ -5,7 +5,7 @@ logo](figures/logo-dark.svg)
 
 The laboratory-reporting layer separates analytical data and QC
 calculations from report metadata, classification, interpretation,
-rendering, and technical provenance. Rendering consumes finalised
+rendering, and technical provenance. Rendering uses the finalised
 objects and does not recalculate or reinterpret analytical values.
 
 ``` r
@@ -87,11 +87,11 @@ concise                 exhaustive
 reviewable              reproducible
 ```
 
-The XeLaTeX toolchain can embed the report fonts and supplies a
-foundation for future archival profiles. The package does not currently
-generate or claim PDF/A output: an archival mode would require a
-controlled colour profile, metadata setup, and validation with an
-independent PDF/A validator before it could be labelled as such.
+Embedding the report fonts with XeLaTeX provides a basis for future
+archival profiles. The package does not currently generate or claim
+PDF/A output: an archival mode would require a controlled colour
+profile, metadata setup, and validation with an independent PDF/A
+validator before it could be labelled as such.
 
 [`cr_report_display_data()`](https://cttir.github.io/cellreportR/reference/cr_report_display_data.md)
 exposes the exact human labels and formatted values used for rendering

@@ -3,13 +3,13 @@
 ![cellreportR logo](figures/logo.svg)![cellreportR
 logo](figures/logo-dark.svg)
 
-The bundled application walks the same pipeline as the package functions
-— read segmented exports, specify the design, apply quality control at
-cell and unit level, standardise, estimate effect sizes with confidence
-intervals at both levels, export a report — in a browser rather than in
-a script. It is meant for laboratory personnel without an R background,
-and for anyone who wants to look at a data set before writing the
-script.
+The bundled application follows the same sequence of analytical steps as
+the package functions — read segmented exports, specify the design,
+apply quality control at cell and unit level, standardise, estimate
+effect sizes with confidence intervals at both levels, export a report —
+in a browser rather than in a script. It is meant for laboratory
+personnel without an R background, and for anyone who wants to look at a
+data set before writing the script.
 
 Every analytical step in the app delegates to an exported `cr_*`
 function, so the app and a scripted analysis produce the same numbers.
@@ -81,9 +81,9 @@ any point, which is the bridge from the app back to a script.
 | **Figures** | Plate map, intensity by treatment, histogram, QC dashboard, spatial map | [`cr_plot_plate()`](https://cttir.github.io/cellreportR/reference/cr_plot_plate.md) and friends |
 | **Report** | Pairwise comparisons, queued figures, and the exported report | [`cr_report()`](https://cttir.github.io/cellreportR/reference/cr_report.md), [`cr_render_report()`](https://cttir.github.io/cellreportR/reference/cr_render_report.md) |
 
-The Quality control tab is the one worth spending time in. Its
-sub-panels are the exclusion table, the disputed verdicts (units whose
-verdict depends on whether the control’s median or mean is used as the
+Review the results in the Quality control tab in detail. Its sub-panels
+are the exclusion table, the disputed verdicts (units whose verdict
+depends on whether the control’s median or mean is used as the
 threshold), the gate figure, the area distribution and the QC log. Rows
 selected in the exclusion table are dropped together with the units that
 fail the gate, which is the interactive form of the reviewed exclusion
