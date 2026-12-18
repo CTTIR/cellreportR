@@ -38,8 +38,8 @@ options(width = 84)
 library(cellreportR)
 ```
 
-`cr_dose_response()` fits three standard models to unit-level summaries of one
-channel across exposure levels:
+`cr_dose_response()` fits three standard models across exposure levels using
+unit-level summaries for a single channel:
 
 * **4PL** — four-parameter logistic in `log10(dose)`, with a free lower
   asymptote;
@@ -142,8 +142,8 @@ lin <- cr_dose_response(exp, channel = "marker_1", model = "linear")
 lin$params
 ```
 
-Here the slope is the change in the unit-level median of `marker_1` per
-tenfold increase in exposure.
+In this analysis, the slope denotes the change in the unit-level median of
+`marker_1` per tenfold increase in exposure.
 
 ## Where this fits
 

@@ -41,19 +41,21 @@ options(width = 84)
 library(cellreportR)
 ```
 
-`vignette("getting-started")` runs the short path on a single plate. This
-vignette runs the long one, in the order the package is meant to be used:
+`vignette("getting-started")` illustrates the abbreviated analysis for a
+single plate. The complete workflow is presented in the intended order of
+analysis:
 
 ```
 files on disk -> units -> quality control -> standardisation
     -> effect sizes at two levels -> sample size -> report
 ```
 
-Every stage is a separate exported function. Nothing here is a wrapper that
-hides a decision, because each of these stages *is* a decision, and the
-package's job is to make it visible and auditable afterwards.
+Every stage is a separate exported function. Each stage *is* a decision.
+Keeping the functions separate makes these decisions explicit and allows them
+to be audited subsequently.
 
-All data below is synthetic and generated in-session under an explicit seed.
+All data in this example are synthetic and are generated within the session
+using an explicitly specified seed.
 
 ## 1. Ingest: the design lives in the tree and the file name
 
@@ -83,8 +85,8 @@ Three things in those names are not decoration:
 
 ### Column names, path levels, file-name grammar
 
-Three small declarations describe the tree. Each is an object you can print
-and check before a single file is read.
+Three small declarations describe the tree. Each object can be printed and
+checked before any file is read.
 
 ```{r spec}
 map <- cr_column_map(
@@ -236,9 +238,8 @@ ref <- cr_batch_reference(ds, channel = "target_signal",
 head(ref[, c("batch_key", "n_cells", "ctrl_n", "ctrl_median", "has_control")], 4)
 ```
 
-Inspect this table before standardising, not after: a batch with very few
-control cells, or none at all, is visible here while it is still cheap to
-notice.
+Inspect this table before standardisation to identify batches with very few or
+no control cells at an early stage.
 
 ```{r standardize}
 ds <- cr_standardize_batch(ds,

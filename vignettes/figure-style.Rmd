@@ -35,10 +35,11 @@ resource_files:
 knitr::opts_chunk$set(fig.width=6,fig.height=3.6)
 ```
 
-cellreportR uses position first, then shape or line type, then colour. Colour is
-intentionally redundant for categorical distinctions. The restrained default
-palette is designed with common colour-vision deficiencies in mind, without a
-claim of formal accessibility certification.
+In cellreportR, differences are represented primarily by position, followed by
+shape or line type and finally by colour. For categorical distinctions, colour
+deliberately repeats information conveyed by the other visual cues. The
+restrained default palette is designed with common colour-vision deficiencies
+in mind, without a claim of formal accessibility certification.
 
 ```{r scales}
 cellreportR::cr_palette()
@@ -62,8 +63,8 @@ qc <- cellreportR::cr_report_qc(c("Criterion A","Criterion B"),c("met","review")
 cellreportR::cr_plot_qc_summary(qc)
 ```
 
-Exports have explicit dimensions and a white background, independent of an
-interactive plotting pane.
+The dimensions and white background of the exported figures are specified
+independently of the interactive plotting pane.
 
 ```{r export, eval=FALSE}
 cellreportR::cr_save_figure(p,"figure.pdf",size="single")
