@@ -11,8 +11,8 @@ well share staining, focus and exposure and are therefore not
 independent. Treating individual cells as independent replicates
 inflates the sample size and overstates the precision of the estimate.
 
-Both resolutions are supported in cellreportR. The intended resolution
-must be specified explicitly:
+Both levels of aggregation are supported in cellreportR. State which
+level was used for the analysis.
 
 - **Cell-level** tests treat each cell as a data point. Use them for
   distributional questions — is there a subpopulation shift, does a
