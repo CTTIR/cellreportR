@@ -3,6 +3,9 @@
 ![cellreportR logo](figures/logo.svg)![cellreportR
 logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889928` is reserved for `cellreportR`
+and will resolve after publication.
+
 The laboratory-reporting layer separates analytical data and QC
 calculations from report metadata, classification, interpretation,
 rendering, and technical provenance. Rendering uses the finalised

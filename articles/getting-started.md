@@ -3,6 +3,9 @@
 ![cellreportR logo](figures/logo.svg)![cellreportR
 logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889928` is reserved for `cellreportR`
+and will resolve after publication.
+
 In cellreportR, a structured, auditable set of estimates is obtained
 from segmented single-cell microscopy data. The abbreviated analysis is
 illustrated for a single plate using the supplied synthetic data. The

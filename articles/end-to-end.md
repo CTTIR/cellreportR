@@ -3,6 +3,9 @@
 ![cellreportR logo](figures/logo.svg)![cellreportR
 logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889928` is reserved for `cellreportR`
+and will resolve after publication.
+
 [`vignette("getting-started")`](https://cttir.github.io/cellreportR/articles/getting-started.md)
 illustrates the abbreviated analysis for a single plate. The complete
 workflow is presented in the intended order of analysis:

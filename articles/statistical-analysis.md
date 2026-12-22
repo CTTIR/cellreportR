@@ -3,6 +3,9 @@
 ![cellreportR logo](figures/logo.svg)![cellreportR
 logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889928` is reserved for `cellreportR`
+and will resolve after publication.
+
 ## Why the level of aggregation matters
 
 In a microscopy-based cell assay, each treatment condition is assessed

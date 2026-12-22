@@ -3,6 +3,9 @@
 ![cellreportR logo](figures/logo.svg)![cellreportR
 logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889928` is reserved for `cellreportR`
+and will resolve after publication.
+
 In cellreportR, differences are represented primarily by position,
 followed by shape or line type and finally by colour. For categorical
 distinctions, colour deliberately repeats information conveyed by the

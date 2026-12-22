@@ -3,6 +3,9 @@
 ![cellreportR logo](figures/logo.svg)![cellreportR
 logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889928` is reserved for `cellreportR`
+and will resolve after publication.
+
 The bundled application follows the same sequence of analytical steps as
 the package functions — read segmented exports, specify the design,
 apply quality control at cell and unit level, standardise, estimate
